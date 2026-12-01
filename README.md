@@ -16,9 +16,6 @@ where assumptions fail, and what the code actually does.
 - **Offensive Security** — attack surfaces, adversarial thinking, and red teaming.
 - **AI Security** — on-device models, LLM applications, and agent workflows.
 
-### Mindset
-
-Read the source. Trace the execution. Challenge the assumptions.
 
 ---
 
